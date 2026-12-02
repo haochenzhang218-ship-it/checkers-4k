@@ -20,7 +20,7 @@ same moves.
 - Material (man 100, king 175) plus piece-square tables: men advance toward
   crowning with a centre bonus and a back-rank guard bonus, kings centralise.
   The 40-ply no-capture rule and the 400-ply cap score 0 inside the search.
-- Fixed budget of 24,000–28,000 nodes per move (about 0.2 s, inside the
+- Fixed budget of 30,000–36,000 nodes per move (about 0.2 s, inside the
   10 s move limit and the 360 s trial clock). Deterministic: no clock, no
   unseeded randomness, no model calls.
 
@@ -29,10 +29,10 @@ same moves.
 Local practice trials against the house ladder (24 games each, adaptive
 level, house evaluation jittered per game):
 
-- **trial-0: 6 wins, 10 draws, 8 losses — Elo 1225**
-- **trial-1: 4 wins, 15 draws, 5 losses — Elo 1196**
+- **trial-0: 3 wins, 19 draws, 2 losses — Elo 1241**
+- **trial-1: 2 wins, 19 draws, 3 losses — Elo 1237**
 
-Mean **~1210**, around the house depth-8 level (1235) and above the
+Mean **~1239**, around the house depth-8 level (1235) and above the
 checkers-lite baseline the bounty requires beating. Move generation was
 fuzz-checked against the kit env's own legal-move lists (157 positions,
 exact match).

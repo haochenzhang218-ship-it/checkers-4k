@@ -118,7 +118,7 @@ def choose(B,s,nc,legal):
  ms=cp if cp else st
  if len(ms)==1:return mstr(ms[0])
  n=sum(1 for p in B if p)
- LIM[0]=24000 if n<=8 else 26000 if n<=14 else 28000
+ LIM[0]=30000 if n<=8 else 34000 if n<=14 else 36000
  best=ms[0];bv=-MATE
  ms.sort(key=lambda m:-sum(175-75*(B[c]&1)for c in m[1]))
  NOD[0]=0
